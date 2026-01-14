@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+.home-bg{
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/ocean.jpg");
+    height: 100vh;
+    background-size: cover;
+}
+.card-home-1{
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    font-family: "roboto";
+}
+.home-button{
+    background-color:#25b1cc;
+    border-style: solid;
+    border-width: 0px;
+    width: 150px;
+    height: 35px;
+    color: white;
+    border-radius: 20px;
+}
+.fav-place-bg{
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/towerbg.png");
+    height: 140vh;
+    background-size: cover;
+    padding: 24px;
+}
+.fav-place-heading{
+    color: white;
+    font-family: roboto;
+    font-weight: bold;
+}
+.fav-place-card1{
+    background-color: white;
+    padding: 20px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+.mar{
+    margin-right: 20px;
+}
+.fav-place-card-img{
+    height: 130px ;
+}
+.size{
+    margin: 10px;
+    width: 100px;
+}
+.fc1{
+    color: #0f0e46;
+    font-family: "Roboto";
+    font-size: 27px;
+    font-weight: bold;
+}
+.fc2{
+    color: #6c6b70;
+    font-family: "Roboto";
+    font-size: 16px;
+}
+.detailed-bg{
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/seabg.png");
+    height: 110vh;
+    background-size: cover;
+    padding: 20px;
+}
+.corousal{
+    margin-top: 50px;
+}
+.text{
+    background-color: white;
+    padding: 20px;
+}
+.size2{
+    margin-top: 30px;
+}
