@@ -1,1 +1,1 @@
-# static-website
+# learning git commands
